@@ -1,6 +1,3 @@
-# qualidade-dados-saude-sql
-Projeto prático em SQLite para validação de censo diário e identificação física (dados fictícios).
-
 # Qualidade de Dados em Saúde (SQL / SQLite)
 
 Projeto prático focado em validação de censo diário e identificação física de pacientes, utilizando **SQLite** e comandos básicos de manipulação e consulta de dados (`SELECT`, `WHERE`, `UPDATE` e `DELETE`, sem uso de `JOIN`).
